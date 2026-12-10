@@ -6,9 +6,8 @@ import os
 
 LINE = (
     "My toothbrush reports to my dentist, my fridge reports to my "
-    "doctor, and last night they held a meeting about me in the "
-    "kitchen — the minutes read: 'Subject still believes he is "
-    "in charge.'"
+    "doctor, and last night they voted 2–0 in the kitchen: I may "
+    "keep the house, but only as their tenant."
 )
 
 
